@@ -40,14 +40,14 @@ Focado em criar **interfaces funcionais**, código limpo e boas práticas.
 
 ##  Projetos em Destaque
 
+-  **ApontiNote – Controle de Garantias**  
+   https://github.com/elielsondev/projeto_app_controle_de_garantia
+
 -  **Jogo de Adivinhação (JS)**  
    https://github.com/lucasts2110-bit/Mini-Jogo-de-Adivinhar
 
 -  **Gerenciador de Produtos**  
    https://github.com/lucasts2110-bit/mod2_BFD
-
--  **ApontiNote – Controle de Garantias**  
-   https://github.com/elielsondev/projeto_app_controle_de_garantia
 
 ##  Contato
 

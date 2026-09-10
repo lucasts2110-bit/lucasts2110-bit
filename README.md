@@ -1,7 +1,7 @@
 <h1 align="center">👋 Olá, eu sou o Lucas Thomaz</h1>
 
 <p align="center">
-  Desenvolvedor Front-end em formação • React • TypeScript • JavaScript
+  Desenvolvedor Front-end • React • TypeScript • JavaScript
 </p>
 
 <p align="center">
@@ -18,8 +18,8 @@
 ##  Sobre mim
 
  Estudante de **Licenciatura em Computação (UFRPE)**  
- Desenvolvedor **Front-end em formação (Softex/Aponti)**  
- Buscando minha **primeira oportunidade na área de tecnologia**
+ Desenvolvedor **Front-end em (Aponti)**  
+ Buscando minha **Oportunidades na área de tecnologia**
 
 Focado em criar **interfaces funcionais**, código limpo e boas práticas.
 
